@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla de calificaciones</title>
+    <style>
+     body {
+        color: rgb(0, 0, 0);
+        font-family:'Courier New', Courier, monospace;
+        background-color: rgb(167, 234, 255);
+     }
+     table {
+        background-color: rgb(152, 221, 198);
+        border-radius: 10px;
+        border: 1px solid #3a5fc4;
+     }
+     td{
+        border: 1px #122e7c79;
+     }
+    </style>
+    
+</head>
+<body>
+    <main>
+
+        <table border="1">
+            <!-- TITULO DE LA TABLA -->
+             <caption>
+                Calificiones de los alumnos
+             </caption>
+             <!-- CABECERA O ENCABEZADO -->
+              <thead>
+                <tr>
+                    <th rowspan="2">Estudiante</th>
+                    <th colspan="3">Calificacion</th>
+                </tr>
+                <tr>
+                    <th>1°Evalucion</th>
+                    <th>2°Evaluciom</th>
+                    <th>Promedio Final</th>
+                </tr>
+              </thead>
+
+              <!-- CUERPO PRINCIPAL DE LA TABLA -->
+               <tbody>
+                <tr>
+                    <td>Remigio</td>
+                    <td>14</td>
+                    <td>05</td>
+                    <td>10</td>
+                </tr>
+                <tr>
+                    <td>Bernardo</td>
+                    <td>15</td>
+                    <td>18</td>
+                    <td>17</td>
+                </tr>
+               </tbody>
+
+               <!-- PIE DE LA TABLA -->
+                <tfoot>
+                    <tr>
+                        <td colspan="3">Numero de alunmos aprobados</td>
+                        <td rowspan="2">1 Alumno(%50)</td>
+                    </tr>
+                </tfoot>
+               
+        </table>
+    </main>
+</body>
+
+</html>
